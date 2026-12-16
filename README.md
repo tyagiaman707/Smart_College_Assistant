@@ -32,6 +32,3 @@ No matching chunks -> "not found" message and OpenAI is not called.
 - GET /api/documents?search=, POST /api/documents (multipart: file,title,description,category), GET/PUT/DELETE /api/documents/{id}, GET /api/documents/{id}/file
 - POST /api/chat  {"question": "..."}
 
-## Known simplifications (mention in viva)
-Login returns the role and the React app guards the pages; the REST API itself is not token-protected. JWT middleware would be the next step.
-Scanned (image-only) PDFs have no extractable text and are rejected.
